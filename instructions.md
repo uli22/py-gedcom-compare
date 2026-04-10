@@ -20,9 +20,14 @@ PY-gedcom_compare/
 └── input/             # GEDCOM-Eingabedateien (*.ged)
 ```
 
-## Aktueller Funktionsumfang (v0.2)
+## Aktueller Funktionsumfang (v0.4)
 - Zwei GEDCOM-Dateien über Datei-Dialog laden (Startvz. automatisch `./input`)
 - Tab **Übersicht**: Dateiname, Personen, Familien, Quellen nebeneinander
+- Tab **Tag-Statistik**: Häufigkeitsauszählung aller GEDCOM-Tags (Tabelle + Balkendiagramm)
+  - Modus „Nur Tag": levelunabhängige Gesamtzählung
+  - Modus „Level + Tag": aufgeteilt nach GEDCOM-Level (L0 INDI, L1 BIRT, L2 DATE, …)
+  - Differenz-Spalte farbkodiert (grün/rot), sortierbar nach Tag oder Häufigkeit
+  - Canvas-Balkendiagramm Top-20, kein externer Dependency-Bedarf
 - Tab **Familienvergleich**:
   - Zusammenfassung: Anzahl identischer, nur-in-A, nur-in-B Familien
   - Liste aller abweichenden Familien mit ID, Vater, Mutter, Kinder

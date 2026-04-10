@@ -2,7 +2,7 @@
 
 Vergleichstool für zwei GEDCOM-Dateien mit grafischer Oberfläche (Tkinter).
 
-**Version:** 0.3 · **Autor:** Hans Ulrich Frink  
+**Version:** 0.4 · **Autor:** Hans Ulrich Frink  
 Erstellt unter Verwendung von GitHub Copilot mit Claude Sonnet 4.6  
 Lizenz: [MIT](LICENSE)
 
